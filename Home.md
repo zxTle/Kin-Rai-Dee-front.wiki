@@ -9,6 +9,7 @@ Website สุ่มรายการเนูอาหาร มีการ�
 * Frontend : Vue.js
 * Backend : Sping boot + Firestore
 ## Personas
+[Personas](https://docs.google.com/document/d/1ki7sWHDdJzHBfVhhE2TbJtsj1fodBqFHNxRKxTGF2hI/edit?usp=sharing)
 ## UI flows
 Link ที่ทำการออกแบบ UI : [KINRAIDEE UI DESIGN FIGMA](https://www.figma.com/file/cnnmjE7w5W1vft9DQbnU7T/Lastest-UI?node-id=0%3A1)
 UI Flow : 
