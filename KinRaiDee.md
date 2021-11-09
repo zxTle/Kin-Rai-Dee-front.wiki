@@ -11,5 +11,7 @@ Website สุ่มรายการเนูอาหาร มีการ�
 ## Personas
 ## UI flows
 Link ที่ทำการออกแบบ UI : [KINRAIDEE UI DESIGN FIGMA](https://www.figma.com/file/cnnmjE7w5W1vft9DQbnU7T/Lastest-UI?node-id=0%3A1)
+UI Flow : 
+
 ## Jira Link 
 [Jira](https://museumpop.atlassian.net/jira/software/projects/KRD/boards/1/roadmap)
