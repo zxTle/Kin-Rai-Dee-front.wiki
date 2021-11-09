@@ -14,6 +14,7 @@ Website สุ่มรายการเนูอาหาร มีการ�
 Link ที่ทำการออกแบบ UI : [KINRAIDEE UI DESIGN FIGMA](https://www.figma.com/file/cnnmjE7w5W1vft9DQbnU7T/Lastest-UI?node-id=0%3A1)
 
 UI Flow : [Flow](https://miro.com/app/board/o9J_lqsgx0E=/?invite_link_id=577526578401)
-
+## Unit Testing
+มีการใช้ Cypress เพื่อ Test Frontend ในส่วนของ feature login / logout
 ## Jira Link 
 [Jira](https://museumpop.atlassian.net/jira/software/projects/KRD/boards/1/roadmap)
